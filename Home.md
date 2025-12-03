@@ -21,10 +21,10 @@ Welcome to the Invaders-SDP-Private wiki!
 
 ### Refactoring View Layer (Before MVC Adoption)  
 
-**Before**
+**[Before]**
   + **DrawManager**: responsible for almost **all rendering operations** by itself  
   
-**After**
+**[After]**
   + **GameView**: Serve as Rendering Orchestrator for Game State
   + **DrawManager**: serve as Rendering Infrastructure Manager
   + **SpriteAtlas**: Manage all sprites of entities
