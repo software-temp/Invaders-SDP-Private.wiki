@@ -7,11 +7,11 @@ Welcome to the Invaders-SDP-Private wiki!
 
 
 # 2. Team temp Collaboration Strategy
-## a) MVC Architecture
-+ Overview
+## a) **MVC Architecture**
++ **Overview**
   + Provides a clear separation of concerns between game logic(Model), rendering(View), and flow control(Controller)
 
-+ Purpose
++ **Purpose**
   + Establish consistent development rules
   + Prevent mixing rendering logic with game logic
   + Improve maintainability, reduces merge conflicts
@@ -19,7 +19,7 @@ Welcome to the Invaders-SDP-Private wiki!
 
 ***
 
-### Refactoring View Layer (Before MVC Adoption)  
+### **Refactoring View Layer**
 
 **[Before]**
   + **DrawManager**: responsible for almost **all rendering operations** by itself  
