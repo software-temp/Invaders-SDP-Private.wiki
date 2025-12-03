@@ -31,7 +31,6 @@ Welcome to the Invaders-SDP-Private wiki!
   + **DTO package**: Transfer Model data to the View in a safe, structured form
     + HUDInfoDTO
     + ShopInfoDTO
-    + GameConstant
   + **Renderer package**: Process actual rendering
     + EntityRenderer
     + UIRenderer
