@@ -1,4 +1,4 @@
-# 📚 TEAM TEMP
+![alt](url)# 📚 TEAM TEMP
 - **Hanyang University ERICA Campus**  
 - **Software Development Practice Course Project**
 
@@ -32,7 +32,7 @@ A collaborative team project reimagining the classic Space Invaders arcade game 
     </td>
     <td align="center">
       <!-- 개발자 2 이미지 -->
-      <img src="IMAGE_URL_2" width="120px;" alt="DEV_NAME_2"/><br />
+      <img src="https://github.com/user-attachments/assets/92043bb3-5792-4437-869e-1e786bd0317f" width="120px;" alt="DEV_NAME_2"/><br />
       <a href="https://github.com/rioluvy">유지성</a>
     </td>
     <td align="center">
