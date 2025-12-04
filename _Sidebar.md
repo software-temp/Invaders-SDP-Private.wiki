@@ -1,2 +1,3 @@
 - [🎮 Game Service Overview](https://github.com/software-temp/Invaders-SDP-Private/wiki/%F0%9F%8E%AE-Game-Service-Overview)
+- [🛠️ Dev Tech Stack & Skill](https://github.com/software-temp/Invaders-SDP-Private/wiki/%F0%9F%9B%A0%EF%B8%8F--Dev-tech-stack-&-skill)
 - [🌟 Collaboration-Strategy](https://github.com/software-temp/Invaders-SDP-Private/wiki/%F0%9F%8C%9F-Collaboration-Strategy)
