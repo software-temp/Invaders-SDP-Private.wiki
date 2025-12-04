@@ -47,7 +47,7 @@ A collaborative team project reimagining the classic Space Invaders arcade game 
     </td>
     <td align="center">
       <!-- 개발자 5 이미지 -->
-      <img src="IMAGE_URL_5" width="120px;" alt="DEV_NAME_5"/><br />
+      <img src="https://github.com/user-attachments/assets/b95846aa-0a7c-4a6f-8cc3-89bc9c203139" width="120px;" alt="DEV_NAME_5"/><br />
       <a href="https://github.com/SeungEon042079">이승언</a>
     </td>
   </tr>
