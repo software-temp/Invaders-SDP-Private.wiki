@@ -1,4 +1,4 @@
-![alt](url)# 📚 TEAM TEMP
+ # 🏢 TEAM TEMP
 - **Hanyang University ERICA Campus**  
 - **Software Development Practice Course Project**
 
