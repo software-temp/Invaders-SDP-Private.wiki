@@ -14,6 +14,7 @@
 
 **[Before]**
   + **DrawManager**: responsible for almost **all rendering operations** by itself  
+  + **GameScreen**: was partially responsible for rendering
   
 **[After]**
   + **GameView**: Serve as Rendering **Orchestrator** for Game State (previously existed in GameScreen)
