@@ -10,6 +10,9 @@
 * **`feature/*`**: 새로운 기능을 개발하는 브랜치입니다.
 * **`hotfix/*`**: 배포 후 발생한 긴급 버그를 수정하는 브랜치입니다.
 
+<img width="1024" height="479" alt="image" src="https://github.com/user-attachments/assets/57833568-4e69-4fb0-8c51-7a44b79697b6" />
+
+
 ### 📌 Naming Convention
 모든 브랜치 이름에는 트래킹을 위해 **Jira Issue Key**를 반드시 포함합니다.
 
