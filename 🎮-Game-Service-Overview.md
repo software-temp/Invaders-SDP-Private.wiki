@@ -75,6 +75,8 @@ and structuring a full game system—skills aligned with real-world development 
 ### 1-4. Overall Gameplay Flow
 
 
+***
+
 ## 2. Game Story Overview (with GamePlay Demo video)
 Level 1 - Contact
 
