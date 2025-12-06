@@ -1,6 +1,6 @@
 ## 1. Introduction to temp Invader Game
 
-① What is Temp Invader Game?
+# 1-1. What is Temp Invader Game?
 
 Temp Invader Game is a modern reinterpretation of the classic Space Invaders.
 It is a 2D arcade shooting game featuring seven progression-based stages (Level 1–7),
