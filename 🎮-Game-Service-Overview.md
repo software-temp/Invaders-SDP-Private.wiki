@@ -6,7 +6,7 @@ Temp Invader Game is a modern reinterpretation of the classic Space Invaders.
 It is a 2D arcade shooting game featuring seven progression-based stages (Level 1–7),
 pattern-driven enemy AI, boss battles, and a skill & item system that adds strategic depth.
 
-> The game focuses on delivering:
+The game focuses on delivering:
 
           • Fast-paced bullet-hell combat
 
