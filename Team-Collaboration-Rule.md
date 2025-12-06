@@ -1,53 +1,52 @@
 # 🛠️ Team Collaboration Rules
 
-우리 팀의 개발 프로세스와 협업 규칙을 정의합니다. 모든 팀원은 원활한 협업과 코드 품질 유지를 위해 아래 규칙을 준수합니다.
+We define our team's development process and collaboration rules. All team members must adhere to the rules below to ensure smooth collaboration and maintain code quality.
 
 ## 1. Branching Strategy
-우리는 **GitHub Flow**를 기반으로 브랜치를 운용합니다.
+We operate branches based on **GitHub Flow**.
 
 ### 📌 Branch Types
-* **`master`**: 제품으로 배포되는 메인 브랜치입니다. (Direct Push 금지)
-* **`feature/*`**: 새로운 기능을 개발하는 브랜치입니다.
-* **`hotfix/*`**: 배포 후 발생한 긴급 버그를 수정하는 브랜치입니다.
+* **`master`**: The main branch deployed as the product. (**Direct Push Prohibited**)
+* **`feature/*`**: Branches for developing new features.
+* **`hotfix/*`**: Branches for fixing urgent bugs occurring after deployment.
 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/57833568-4e69-4fb0-8c51-7a44b79697b6" />
 
 
 ### 📌 Naming Convention
-모든 브랜치 이름에는 트래킹을 위해 **Jira Issue Key**를 반드시 포함합니다.
+All branch names must include the **Jira Issue Key** for tracking purposes.
 
 - `feature/[Jira-Key]-[Description]`
 - `hotfix/[Jira-Key]-[Description]`
 
-> **Ex)** `feature/PROJ-101-login-page`
+> **Ex)** `feature/SCRUM-53-guided_missile`
 
 ---
 
 ## 2. Jira Integration & Commit Convention
-이슈 트래킹과 코드 변경 사항의 연결을 위해 엄격한 컨벤션을 따릅니다.
+We follow strict conventions to link issue tracking with code changes.
 
 ### 📌 Commit Message Format
-커밋 메시지 헤더에 이슈 키를 포함하여 Jira 티켓과 연동되도록 합니다.
+Include the Issue Key in the commit message header to ensure it links with the Jira ticket.
 
 - `[Type]-[Jira-Key]: [Description]`
 
-> **Ex)** `feat-PROJ-101: 로그인 페이지 레이아웃 구현`
-> **Ex)** `fix-PROJ-102: 로그인 버튼 비활성화 오류 수정`
+> **Ex)** `feat-SCRUM-53: Implement guided missile feature`
 
 ### 📌 Work Rules
-* **Traceability**: 커밋 메시지, PR 제목, 브랜치 이름 등 모든 곳에 **Jira Issue Key**를 명시합니다.
-* **Status Management**: Jira 티켓의 상태 변경(To Do → In Progress → Done)은 작업자가 **수동**으로 최신화합니다.
+* **Traceability**: Explicitly state the **Jira Issue Key** everywhere, including commit messages, PR titles, and branch names.
+* **Status Management**: Status changes of Jira tickets (To Do → In Progress → Done) must be updated **manually** by the assignee.
 
 ---
 
 ## 3. Pull Request (PR) Process
 
 ### 📋 PR Rules
-* **1 PR 1 Feature**: 하나의 PR은 하나의 기능 단위로 작성하는 것을 원칙으로 합니다.
-* **No File Limit**: 파일 변경 개수에 제한은 없으나, 리뷰 효율을 고려하여 작성합니다.
+* **1 PR 1 Feature**: As a rule, one PR should correspond to one feature unit.
+* **No File Limit**: There is no limit on the number of file changes, but please write with review efficiency in mind.
 
 ### 📝 PR Template
-PR 작성 시 아래 템플릿 양식을 준수합니다.
+Please adhere to the template below when creating a PR.
 
 🚩 What is this PR?
 
@@ -67,28 +66,28 @@ To-do:
 ⚙️ Additional Notes
 
 ## 4. Code Review Policy
-코드 품질 유지와 안정성을 위해 강도 높은 리뷰 프로세스를 거칩니다.
+We undergo a rigorous review process to maintain code quality and stability.
 
 ### 🛡️ Branch Protection (`master`)
-* **Direct Push 금지**: 모든 변경사항은 PR을 통해서만 병합됩니다.
-* **CI Build Check**: CI 빌드가 성공해야만 병합(Merge)이 가능합니다.
-* **Review Requirement**: 최소 **2명 이상의 리뷰어 승인(Approve)**이 있어야 병합이 가능합니다.
+* **Direct Push Prohibited**: All changes are merged only via PR.
+* **CI Build Check**: Merging is possible only if the CI build succeeds.
+* **Review Requirement**: Merging is possible only with **approval from at least 2 reviewers**.
 
 ### 👁️ Review Focus
-리뷰어(Pool: 3명)는 다음 사항을 중점적으로 검토합니다.
-1. **MVC Pattern**: 아키텍처 패턴을 올바르게 준수했는가?
-2. **Consistency**: 기존 코드 스타일 및 구조와 일관성이 있는가?
-3. **Reusability**: 코드의 재사용성을 고려하여 작성되었는가?
+Reviewers (Pool: 3 people) focus on the following points:
+1. **MVC Pattern**: Is the architecture pattern correctly followed?
+2. **Consistency**: Is it consistent with the existing code style and structure?
+3. **Reusability**: Is the code written with reusability in mind?
 
 ---
 
 ## 5. Review Communication Rule (Pn Rule)
-리뷰어의 의도를 명확히 전달하기 위해 **Pn 룰(Priority Rule)**을 사용합니다. 코멘트 작성 시 말머리에 태그를 붙여주세요.
+We use the **Pn Rule (Priority Rule)** to clearly convey the reviewer's intent. Please add the tag at the beginning of your comment.
 
-| Tag | 의미 | Action | 설명 |
+| Tag | Meaning | Action | Description |
 |:---:|:---:|:---:|:---|
-| **P1** | **꼭 반영해주세요** | `Request changes` | 서비스에 중대한 오류를 발생시킬 가능성이 있거나 반드시 수정이 필요한 경우입니다. 작성자는 반드시 반영하거나, 합당한 이유로 리뷰어를 설득해야 합니다. |
-| **P2** | **적극적으로 고려해주세요** | `Request changes` | 수용을 권장하며, 수용할 수 없는 경우 적합한 의견을 들어 토론할 것을 권장합니다. |
-| **P3** | **웬만하면 반영해 주세요** | `Comment` | 수용하거나, 반영할 수 없다면 이유나 추후 계획(Jira 티켓 등)을 명시하는 것을 권장합니다. |
-| **P4** | **반영해도 좋고<br>넘어가도 좋습니다** | `Approve` | 작성자가 무시해도 괜찮습니다. 해당 의견을 반영하는 게 좋을지 고민해 보는 정도면 충분합니다. |
-| **P5** | **그냥 사소한 의견입니다** | `Approve` | 작성자가 아무런 의견을 달지 않고 무시해도 괜찮습니다. |
+| **P1** | **Must be reflected** | `Request changes` | Potential to cause critical errors in the service or requires mandatory correction. The author must reflect this or persuade the reviewer with valid reasons. |
+| **P2** | **Strongly consider** | `Request changes` | Adoption is recommended. If it cannot be adopted, discussing it with appropriate reasoning is recommended. |
+| **P3** | **Reflect if possible** | `Comment` | Adoption is recommended. If it cannot be reflected, stating the reason or future plan (e.g., Jira ticket) is recommended. |
+| **P4** | **Okay to reflect,<br>Okay to skip** | `Approve` | The author may ignore this. It is sufficient to just consider whether it would be good to reflect the opinion. |
+| **P5** | **Just a trivial opinion** | `Approve` | The author may ignore this without leaving any feedback. |
