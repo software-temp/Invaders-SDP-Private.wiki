@@ -74,9 +74,9 @@ and structuring a full game system—skills aligned with real-world development 
 
 ###  Player Skills
 
-1-1. Teleport
-1-2. Charging Skill
-1-3. Origin Skill
+*  Teleport
+*  Charging Skill
+*  Origin Skill
 ###  Enemy Formation Patterns
 
 2-1. Side Loop Formation
