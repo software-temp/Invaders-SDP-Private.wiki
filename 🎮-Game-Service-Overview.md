@@ -24,14 +24,14 @@ It adopts an MVC architecture, integrates pattern-based boss attack logic, and p
 
 ✔ 1. Strengthening Team Development Experience
 
-• Applied a GitHub Flow branching strategy
+          • Applied a GitHub Flow branching strategy
 
-• Used a PR-centered code review workflow
+          • Used a PR-centered code review workflow
 
-• Enabled automatic Jira ↔ GitHub integration for tracking issues and progress
+          • Enabled automatic Jira ↔ GitHub integration for tracking issues and progress
 
-• Practiced Agile/SCRUM:
-Daily Scrum, Sprint Planning, Review, and Retrospective
+          • Practiced Agile/SCRUM:
+            Daily Scrum, Sprint Planning, Review, and Retrospective
 
 ✔ 2. Building a Well-Structured Codebase
 
