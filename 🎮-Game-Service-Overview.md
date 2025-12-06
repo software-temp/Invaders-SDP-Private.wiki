@@ -74,13 +74,13 @@ and structuring a full game system—skills aligned with real-world development 
 
 ### 1-4. Overall Gameplay Flow
 
-Temp Invader Game progresses through seven stages, each introducing new enemy patterns and attack behaviors.  
+* Temp Invader Game progresses through seven stages, each introducing new enemy patterns and attack behaviors.  
 Players advance by defeating enemy formations using basic attacks and various skills.
 
-In the later stages, boss encounters appear with multi-phase attack patterns.  
+* In the later stages, boss encounters appear with multi-phase attack patterns.  
 Enemies drop items that help players adapt their playstyle throughout the run.
 
-As the game progresses, both difficulty and bullet density increase.  
+1. As the game progresses, both difficulty and bullet density increase.  
 The game ends when the player clears the final stage or loses all health, and all scores and coins are reset.
 
 
