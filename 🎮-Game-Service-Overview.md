@@ -72,6 +72,25 @@ and structuring a full game system—skills aligned with real-world development 
 
 ### 1-3. Key Features
 
+###  Player Skills
+
+1-1. Teleport
+1-2. Charging Skill
+1-3. Origin Skill
+###  Enemy Formation Patterns
+
+2-1. Side Loop Formation
+2-2. Cross Formation
+2-3. Vertical Loop Formation
+###  Boss Attack Patterns
+
+3-1. Apocalypse Attack
+3-2. Blackhole Pattern
+3-3. Dash Attack
+3-4. Spawn Mob Pattern
+3-5. Time Gap Attack
+
+
 ### 1-4. Overall Gameplay Flow
 
 * Temp Invader Game progresses through seven stages, each introducing new enemy patterns and attack behaviors.  
