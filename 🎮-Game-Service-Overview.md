@@ -75,20 +75,31 @@ and structuring a full game system—skills aligned with real-world development 
 ###  Player Skills
 
 *  Teleport
+
+
+https://github.com/user-attachments/assets/770f6945-e3a8-4e17-9382-655b0ebac663
+
+
+
 *  Charging Skill
+
+https://github.com/user-attachments/assets/b396539d-f391-4bca-89a0-d00ca0b693d8
+
+
 *  Origin Skill
 ###  Enemy Formation Patterns
 
-2-1. Side Loop Formation
-2-2. Cross Formation
-2-3. Vertical Loop Formation
+*  Side Loop Formation
+*  Cross Formation
+*  Vertical Loop Formation
+
 ###  Boss Attack Patterns
 
-3-1. Apocalypse Attack
-3-2. Blackhole Pattern
-3-3. Dash Attack
-3-4. Spawn Mob Pattern
-3-5. Time Gap Attack
+*  Apocalypse Attack
+*  Blackhole Pattern
+*  Dash Attack
+*  Spawn Mob Pattern
+*  Time Gap Attack
 
 
 ### 1-4. Overall Gameplay Flow
