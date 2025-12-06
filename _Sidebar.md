@@ -7,6 +7,3 @@
   - [📋 3.2 Team Collaboration Rule](https://github.com/software-temp/Invaders-SDP-Private/wiki/Team-Collaboration-Rule)
   - [📋 3.3 Agile Process](https://github.com/software-temp/Invaders-SDP-Private/wiki/3.3-Agile-Process)
 - [🤔 4. Team Reflection](https://github.com/software-temp/Invaders-SDP-Private/wiki/%F0%9F%A4%94-Temp-Reflection)
-
-
-https://github.com/software-temp/Invaders-SDP-Private/wiki/%F0%9F%8E%AE-Game-Service-Overview
