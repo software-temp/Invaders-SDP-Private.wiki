@@ -90,8 +90,21 @@ https://github.com/user-attachments/assets/b396539d-f391-4bca-89a0-d00ca0b693d8
 ###  Enemy Formation Patterns
 
 *  Side Loop Formation
+
+
+https://github.com/user-attachments/assets/33cec700-3b8a-42d6-9d62-a09d9dff5bf6
+
+
 *  Cross Formation
+
+
+https://github.com/user-attachments/assets/f91a5edc-d6f7-4f94-9788-1ae6335c5eb5
+
+
 *  Vertical Loop Formation
+
+
+https://github.com/user-attachments/assets/5283d339-2fac-46d3-860c-9fda5f06d305
 
 ###  Boss Attack Patterns
 
@@ -142,4 +155,6 @@ Level 6 — Swarm
 
 
 Level 7 — Omega
+
+
 
