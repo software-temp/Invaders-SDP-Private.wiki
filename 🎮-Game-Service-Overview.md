@@ -19,7 +19,7 @@ The game focuses on delivering:
 Temp Invader Game was developed not only as a gameplay project but also as a structured software system.
 It adopts an MVC architecture, integrates pattern-based boss attack logic, and provides a modular setup for entities, items, and skills.
 
-### ③  Why We Built It
+### 1-2. Why We Built It
 
 
 ✔ 1. Strengthening Team Development Experience
@@ -66,9 +66,9 @@ Through this project, our team gained hands-on experience not only in implementi
 but also in software design, collaboration, maintainability, scalability,
 and structuring a full game system—skills aligned with real-world development practices.
 
-③ Key Features
+### 1-3. Key Features
 
-④ Overall Gameplay Flow
+### 1-4. Overall Gameplay Flow
 
 
 ## 2. Game Story Overview (with GamePlay Demo video)
