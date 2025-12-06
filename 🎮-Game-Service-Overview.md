@@ -13,9 +13,14 @@
 Level 1 - Contact
 
 Level 2 — Ambush
+
 Level 3 — Nebula
+
 Level 4 — The Fleet
+
 Level 5 — Labyrinth
+
 Level 6 — Swarm
+
 Level 7 — Omega
 
