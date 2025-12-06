@@ -1,6 +1,7 @@
 - [🎮 1. Game Service Overview](https://github.com/software-temp/Invaders-SDP-Private/wiki/%F0%9F%8E%AE-Game-Service-Overview)
-  - [🎮 1.1 Game Introduction](https://github.com/software-temp/Invaders-SDP-Private/wiki/%F0%9F%8E%AE-Game-Service-Overview)
-  - [🎮 1.2 key-features](https://github.com/software-temp/Invaders-SDP-Private/wiki/%F0%9F%8E%AE-Game-Service-Overview)
+  * [[1.1 Game Introduction]]
+  * [[1.2 Key Features]]
+  * [[1.3 Gameplay Flow]]
 - [🛠️ 2. Dev Tech Stack & Skill](https://github.com/software-temp/Invaders-SDP-Private/wiki/%F0%9F%9B%A0%EF%B8%8F--Dev-tech-stack-&-skill)
 - [🌟 3. Collaboration-Strategy](https://github.com/software-temp/Invaders-SDP-Private/wiki/%F0%9F%8C%9F-Collaboration-Strategy)
   - [📋 3.1 MVC Architecture](https://github.com/software-temp/Invaders-SDP-Private/wiki/MVC-Architecture)
