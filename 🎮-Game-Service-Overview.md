@@ -8,13 +8,13 @@ pattern-driven enemy AI, boss battles, and a skill & item system that adds strat
 
 The game focuses on delivering:
 
-Fast-paced bullet-hell combat
+• Fast-paced bullet-hell combat
 
-Stage-specific themes and atmosphere
+• Stage-specific themes and atmosphere
 
-Gradually increasing difficulty
+• Gradually increasing difficulty
 
-An experience that aims for “more than just simple shooting.”
+• An experience that aims for “more than just simple shooting.”
 
 Temp Invader Game was developed not only as a gameplay project but also as a structured software system.
 It adopts an MVC architecture, integrates pattern-based boss attack logic, and provides a modular setup for entities, items, and skills.
@@ -22,43 +22,43 @@ It adopts an MVC architecture, integrates pattern-based boss attack logic, and p
 ② Why We Built It
 ✔ 1. Strengthening Team Development Experience
 
-Applied a GitHub Flow branching strategy
+• Applied a GitHub Flow branching strategy
 
-Used a PR-centered code review workflow
+• Used a PR-centered code review workflow
 
-Enabled automatic Jira ↔ GitHub integration for tracking issues and progress
+• Enabled automatic Jira ↔ GitHub integration for tracking issues and progress
 
-Practiced Agile/SCRUM:
+• Practiced Agile/SCRUM:
 Daily Scrum, Sprint Planning, Review, and Retrospective
 
 ✔ 2. Building a Well-Structured Codebase
 
-Fully refactored legacy code into an MVC architecture
+• Fully refactored legacy code into an MVC architecture
 
-Clearly separated Model, View, Controller responsibilities
+• Clearly separated Model, View, Controller responsibilities
 
-Improved maintainability with modular packages:
+• Improved maintainability with modular packages:
 Renderer, DTO, Entity, Pattern, etc.
 
 ✔ 3. Implementing Complex Game Systems
 
-Designed multiple enemy movement & attack patterns
+• Designed multiple enemy movement & attack patterns
 
-Built multi-phase boss battle patterns
+• Built multi-phase boss battle patterns
 
-Implemented a player skill system (Teleport, Invincibility, Charging, Origin Skill)
+• Implemented a player skill system (Teleport, Invincibility, Charging, Origin Skill)
 
-Developed a JSON-based level configuration system
+• Developed a JSON-based level configuration system
 
 ✔ 4. Experiencing a Realistic Development Workflow
 
-Worked in Sprint cycles for iterative development
+• Worked in Sprint cycles for iterative development
 
-Created a CI pipeline for automated build & test
+• Created a CI pipeline for automated build & test
 
-Used GitHub Actions for continuous integration
+• Used GitHub Actions for continuous integration
 
-Improved collaboration by handling large merge conflicts and cross-team communication
+• Improved collaboration by handling large merge conflicts and cross-team communication
 
 Through this project, our team gained hands-on experience not only in implementing game features,
 but also in software design, collaboration, maintainability, scalability,
