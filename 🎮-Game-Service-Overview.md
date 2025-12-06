@@ -20,6 +20,8 @@ Temp Invader Game was developed not only as a gameplay project but also as a str
 It adopts an MVC architecture, integrates pattern-based boss attack logic, and provides a modular setup for entities, items, and skills.
 
 
+***
+
 
 ### 1-2. Why We Built It
 
