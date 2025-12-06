@@ -8,13 +8,13 @@ pattern-driven enemy AI, boss battles, and a skill & item system that adds strat
 
 The game focuses on delivering:
 
-• Fast-paced bullet-hell combat
+          • Fast-paced bullet-hell combat
 
-• Stage-specific themes and atmosphere
+          • Stage-specific themes and atmosphere
 
-• Gradually increasing difficulty
+          • Gradually increasing difficulty
 
-• An experience that aims for “more than just simple shooting.”
+          • An experience that aims for “more than just simple shooting.”
 
 Temp Invader Game was developed not only as a gameplay project but also as a structured software system.
 It adopts an MVC architecture, integrates pattern-based boss attack logic, and provides a modular setup for entities, items, and skills.
