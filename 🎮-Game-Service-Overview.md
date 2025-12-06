@@ -35,32 +35,32 @@ It adopts an MVC architecture, integrates pattern-based boss attack logic, and p
 
 ✔ 2. Building a Well-Structured Codebase
 
-• Fully refactored legacy code into an MVC architecture
+          • Fully refactored legacy code into an MVC architecture
 
-• Clearly separated Model, View, Controller responsibilities
+          • Clearly separated Model, View, Controller responsibilities
 
-• Improved maintainability with modular packages:
-Renderer, DTO, Entity, Pattern, etc.
+          • Improved maintainability with modular packages:
+          Renderer, DTO, Entity, Pattern, etc.
 
 ✔ 3. Implementing Complex Game Systems
 
-• Designed multiple enemy movement & attack patterns
+          • Designed multiple enemy movement & attack patterns
 
-• Built multi-phase boss battle patterns
+          • Built multi-phase boss battle patterns
 
-• Implemented a player skill system (Teleport, Invincibility, Charging, Origin Skill)
+          • Implemented a player skill system (Teleport, Invincibility, Charging, Origin Skill)
 
-• Developed a JSON-based level configuration system
+          • Developed a JSON-based level configuration system
 
 ✔ 4. Experiencing a Realistic Development Workflow
 
-• Worked in Sprint cycles for iterative development
+          • Worked in Sprint cycles for iterative development
+          
+          • Created a CI pipeline for automated build & test
 
-• Created a CI pipeline for automated build & test
+          • Used GitHub Actions for continuous integration
 
-• Used GitHub Actions for continuous integration
-
-• Improved collaboration by handling large merge conflicts and cross-team communication
+          • Improved collaboration by handling large merge conflicts and cross-team communication
 
 Through this project, our team gained hands-on experience not only in implementing game features,
 but also in software design, collaboration, maintainability, scalability,
