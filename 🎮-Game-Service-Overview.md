@@ -80,7 +80,7 @@ Players advance by defeating enemy formations using basic attacks and various sk
 * In the later stages, boss encounters appear with multi-phase attack patterns.  
 Enemies drop items that help players adapt their playstyle throughout the run.
 
-1. As the game progresses, both difficulty and bullet density increase.  
+* As the game progresses, both difficulty and bullet density increase.  
 The game ends when the player clears the final stage or loses all health, and all scores and coins are reset.
 
 
