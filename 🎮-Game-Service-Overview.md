@@ -1,4 +1,4 @@
-************************************## 1. Introduction to temp Invader Game************************************
+## 1. Introduction to temp Invader Game
 
 ① What is Temp Invader Game?
 
