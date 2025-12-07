@@ -50,3 +50,6 @@
   + **pattern package**:  defines all attack, movement, and behavior patterns used by bosses and enemies
   + **ship package**: defines all ship-type entities used by the player and enemies
   + **skill package**: defines all skills used by players
+<img width="2000" height="1000" alt="mvc" src="https://github.com/user-attachments/assets/3d26896e-7773-4cff-97ae-b23fe82af987" />
+
+
