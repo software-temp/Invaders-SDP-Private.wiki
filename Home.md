@@ -65,3 +65,8 @@ A collaborative team project reimagining the classic Space Invaders arcade game 
     </td>
   </tr>
 </table>
+
+## ⚒️ TEMP Collaboration Tools Links
+
+- 📝 [TEMP Notion Page](https://www.notion.so/26fe0815dfaa8028bdcce773e151d67d?source=copy_link)
+- 📊 [TEMP JIRA Page](https://erica-temp.atlassian.net/jira/software/projects/SCRUM/boards/1)
